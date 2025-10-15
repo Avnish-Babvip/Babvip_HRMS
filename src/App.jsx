@@ -1,10 +1,14 @@
-import React from "react";
+import { RouterProvider } from "react-router-dom";
+import { appRouter } from "./routes/routes";
 
 function App() {
   return (
-    <>
-      <div className="text-blue-700">HELLO </div>
-    </>
+    <div className="font-poppins">
+      <RouterProvider
+        key="default" // Ensures re-render when settings change
+        router={appRouter}
+      />
+    </div>
   );
 }
 
